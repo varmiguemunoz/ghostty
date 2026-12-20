@@ -1,0 +1,41 @@
+font-family = Departure Mono
+font-family = JetBrainsMono Nerd Font
+font-size = 18
+
+background = 211915
+foreground = eee0cf
+cursor-color = e6bf7c
+cursor-text = 211915
+
+background-opacity = 0.95
+background-blur-radius = 20
+
+selection-background = 5a4738
+selection-foreground = eee0cf
+
+palette = 0=#453629
+palette = 1=#d9705f
+palette = 2=#a8b57a
+palette = 3=#e6bf7c
+palette = 4=#c8a98a
+palette = 5=#dba58c
+palette = 6=#8fb09a
+palette = 7=#c4ac95
+
+palette = 8=#937b67
+palette = 9=#e58a79
+palette = 10=#bdc993
+palette = 11=#f0d09a
+palette = 12=#dcc0a3
+palette = 13=#e8bfa5
+palette = 14=#a9c6b2
+palette = 15=#eee0cf
+
+window-padding-x = 12
+window-padding-y = 10
+window-padding-balance = true
+
+shell-integration-features = no-title
+
+# Added by OmniWM app theming: follow OmniWM’s palette in light and dark
+theme = light:omniwm-light,dark:omniwm-dark
